@@ -1,0 +1,15 @@
+.img{
+    height: 200px;
+    width: 100%;
+    background-color: aqua;
+}
+section .card:hover{
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+.button-for-img{
+    display: none;
+}
+section .card:hover .button-for-img{
+    display: block;
+}
